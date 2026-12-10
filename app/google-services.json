@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563782191827",
+    "project_id": "shiftpulse-9ef83",
+    "storage_bucket": "shiftpulse-9ef83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563782191827:android:4827e5335632189308a226",
+        "android_client_info": {
+          "package_name": "kz.emberdi.shiftpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBbynQL5zEeBqVqXq9IZIxzHSULTCcC46U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
